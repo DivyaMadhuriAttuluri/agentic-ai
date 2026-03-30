@@ -1,0 +1,43 @@
+# Assignment 4 — Multi-Step Planning Agent
+
+## What it does
+Agent that plans multiple steps, executes them one by one, and shows intermediate outputs before giving a final summary.
+
+## How to run
+cd day4
+python agent.py
+
+## Example interaction
+You: Find the average of 5, 10, 15 and summarize the result
+
+[Plan: extract_numbers → compute_average → generate_summary]
+
+Step-by-step execution
+Step 1: extract_numbers
+  → Extracted numbers: [5.0, 10.0, 15.0]
+
+Step 2: compute_average
+  → Average = 10.00
+
+Step 3: generate_summary
+  → Summary generated
+
+Final Output
+Agent: You provided the numbers: 5, 10, 15.
+Operation performed: Average.
+Result: 10.00.
+Additional info - Sum: 30.00, Min: 5.0, Max: 15.0, Count: 3.
+
+## Supported operations
+| Query contains | Operation |
+|---|---|
+| average / mean | Computes average |
+| sum / total / add | Computes sum |
+| max / maximum | Finds maximum |
+| min / minimum | Finds minimum |
+
+## Key concepts learned
+- Task decomposition (planning)
+- Sequential multi-step execution
+- Shared context and state between steps
+- Intermediate output visibility
